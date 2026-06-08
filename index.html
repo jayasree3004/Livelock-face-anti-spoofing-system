@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Face Anti-Spoofing System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🚗 Vehicle Face Anti-Spoofing System</h1>
+
+  <section id="enroll-section">
+    <h2>Enroll Authorized Users (max 5)</h2>
+    <input type="text" id="userName" placeholder="Enter Name">
+    <input type="file" id="userPhoto" accept="image/*">
+    <button id="enrollBtn">Enroll</button>
+    <ul id="userList"></ul>
+  </section>
+
+  <hr>
+
+  <section id="access-section">
+    <h2>Vehicle Access</h2>
+    <video id="camera" autoplay playsinline></video><br>
+    <button id="scanBtn">Scan Face</button>
+    <div id="result"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
